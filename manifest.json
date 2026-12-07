@@ -18,12 +18,30 @@
     "sha256": "959e5df8a05973bc0296e736a0c5b9775181f22764022dc18cd6fb7a7792a1a0",
     "thumbSha256": "38f3cc0fe508aa91ae4998a5696cb400399ef3f3e4fee1deee726f4a88fb1e8f"
    },
+   "12073-012": {
+    "pdf": "site-maps/SSI_Site_Map_12073-012.pdf",
+    "thumb": "site-maps/thumbs/sitemap_12073-012.jpg",
+    "bytes": 1357167,
+    "sha256": "9cbe48e4e8903a5263be9cacbaa3620a4216799e1e5fa1a67cc8fc5e8bb536ae",
+    "thumbSha256": "5e59897701dbb2a4ce729f39a5c8aebd727d2385380bf7f3e600f80c35a7c0da",
+    "priorBoundary": true,
+    "mapAcres": 167.9
+   },
    "12073-021": {
     "pdf": "site-maps/SSI_Site_Map_12073-021.pdf",
     "thumb": "site-maps/thumbs/sitemap_12073-021.jpg",
     "bytes": 1453669,
     "sha256": "3971f304686809aa40f48f930059a6750b15934ef1648d8729f8295b0c605fa3",
     "thumbSha256": "7b8719a99012fffb4c999cd184fd75ef4f477cb62c12d0e8b83db61940515b02"
+   },
+   "12073-024": {
+    "pdf": "site-maps/SSI_Site_Map_12073-024.pdf",
+    "thumb": "site-maps/thumbs/sitemap_12073-024.jpg",
+    "bytes": 1320304,
+    "sha256": "4cf4e000ab73be84066c041b8eb79678e63db53a7966e7975066e45421c4d3f7",
+    "thumbSha256": "f0eec189fd0b1862f5bfcf00f2b094def81b41016994f360fa249b09a2c8d9e3",
+    "priorBoundary": true,
+    "mapAcres": 158.8
    },
    "12073-025": {
     "pdf": "site-maps/SSI_Site_Map_12073-025.pdf",
@@ -52,6 +70,15 @@
     "bytes": 1271942,
     "sha256": "13920170fb064bd3b1e33daeb0cace31c6d49064b7c0ab61a1db7cf359d2c2a6",
     "thumbSha256": "f97449d391c0f34e574bcc751d6ab65f79c3e917c52e0fc5601fd2162d7c600c"
+   },
+   "12073-034": {
+    "pdf": "site-maps/SSI_Site_Map_12073-034.pdf",
+    "thumb": "site-maps/thumbs/sitemap_12073-034.jpg",
+    "bytes": 1137928,
+    "sha256": "c025470cfb400d9b861c6ff492828d688e4d63f5341665aa8910537c94201989",
+    "thumbSha256": "98474179076dc9e255bf6fbc01b651fa6ca67444b673d48e2464db93e05a758e",
+    "priorBoundary": true,
+    "mapAcres": 58.5
    },
    "12073-041": {
     "pdf": "site-maps/SSI_Site_Map_12073-041.pdf",
@@ -94,6 +121,15 @@
     "bytes": 1237192,
     "sha256": "455fca06d1aa83c473f899a48abdf4d3b818c27270460489102b0a81432c7443",
     "thumbSha256": "c3eb3cb633b5f5c14f5184c53755ebacce4f147fc5db1d1d9fcc1d82f4556e2b"
+   },
+   "12073-052": {
+    "pdf": "site-maps/SSI_Site_Map_12073-052.pdf",
+    "thumb": "site-maps/thumbs/sitemap_12073-052.jpg",
+    "bytes": 1123733,
+    "sha256": "2063db0f829ce8d9eb31c1765c32b3e4c8e4569023dce81710d7fe2232bcc115",
+    "thumbSha256": "b07f774c08878420a75cc31cdfbf118d80bd3eaf4cf2d70648b1a991b3abde81",
+    "priorBoundary": true,
+    "mapAcres": 46.6
    },
    "12073-053": {
     "pdf": "site-maps/SSI_Site_Map_12073-053.pdf",
