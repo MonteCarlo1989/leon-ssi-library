@@ -160,5 +160,19 @@
     "thumbSha256": "352a818cac154e552fddcfd17fc7dfaec4430d304d7432a7f8329a01b5276bb8"
    }
   }
- }
+ },
+ "files": [
+  {
+   "path": "people/headshot_keith_bowers.jpg",
+   "sha256": "6030ae150bb08f18acfc02dcbc788601ed673fff95abadf70f8970ecb137497d"
+  },
+  {
+   "path": "people/headshot_richard_darabi.jpg",
+   "sha256": "67c7c892db1db4269f35ccdb83469d809b7accbda3f57b981fba88c06c594bde"
+  },
+  {
+   "path": "people/headshot_victor_leotta.jpg",
+   "sha256": "cf1c60c21dd8e91a894a30ae95847b36a45b4c46062201be669e0565be986521"
+  }
+ ]
 }
