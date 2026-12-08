@@ -1,6 +1,6 @@
 {
  "name": "Leon County SSI Program document library",
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "siteMaps": {
   "note": "Public edition. Map production date January 10, 2024. The Owner(s) of Record panel and the internal file path are removed.",
   "files": {
@@ -173,6 +173,22 @@
   {
    "path": "people/headshot_victor_leotta.jpg",
    "sha256": "cf1c60c21dd8e91a894a30ae95847b36a45b4c46062201be669e0565be986521"
+  },
+  {
+   "path": "briefs/OEV_SSI_Program_Overview.pdf",
+   "sha256": "f6909f48bae98aeeb21f1440dc849bf4b131aa08a1284c44a2e8367f7fb66597"
+  },
+  {
+   "path": "briefs/thumbs/OEV_SSI_Program_Overview.jpg",
+   "sha256": "164aa3770c7c7b9da14a256fe50c42ad7def45a585c07fcace5ea333a8cee55e"
+  },
+  {
+   "path": "briefs/OEV_SSI_Program_History_and_Accomplishments.pdf",
+   "sha256": "4f514b586c57aa6b737eb6c059a2896deee11c7ce08fa6c488c5cd834b7b06b7"
+  },
+  {
+   "path": "briefs/thumbs/OEV_SSI_Program_History_and_Accomplishments.jpg",
+   "sha256": "109d7d2b496909f105dd5fc56b7250ce17c740db5c9ab1673e764db93dddc17e"
   }
  ]
 }
